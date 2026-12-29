@@ -1,0 +1,10 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.deftglitter.agenda2027",
+      "sha256_cert_fingerprints": ["8C:FF:D6:0A:C3:3C:C2:06:AB:EF:51:EA:12:04:3D:90:C1:0E:4C:85:E2:F5:E3:52:B5:6B:44:CC:DC:F7:8D:3E"]
+    }
+  }
+]
